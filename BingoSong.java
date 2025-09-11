@@ -1,10 +1,13 @@
 public class BingoSong{
 
-    public BingoSong(){
+    public BingoSong() throws InterruptedException {
         for (int ganti = 0; ganti <= 5; ganti++){
             cetak("");
+            Thread.sleep(800);
             cetak("There was a farmer who had a dog,");
+            Thread.sleep(1500);
             cetak("And Bingo was his name-o.");
+            Thread.sleep(1200);
 
             for (int i = 0; i < 3; i++){
                 String baris = "";
@@ -17,6 +20,7 @@ public class BingoSong{
                     }
                 }
                 cetak(baris);
+                Thread.sleep(800);
             }
             cetak("And Bingo was his name-o.");
         }
@@ -30,13 +34,13 @@ public class BingoSong{
     private void cetak(String teks){
         System.out.println(teks);
         try{
-            Thread.sleep(500);
+            Thread.sleep(1000);
         }catch (InterruptedException e){
             e.printStackTrace();
         }
     }
 
-    public static void main(String[] args){
+    public static void main(String[] args) throws InterruptedException {
         new BingoSong();
     }
 }
